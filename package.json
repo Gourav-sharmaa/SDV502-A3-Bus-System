@@ -1,0 +1,15 @@
+{
+  "name": "sdv502-a3-bus-system",
+  "version": "1.0.0",
+  "description": "Bus ticketing system with Jest tests for CI",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --coverage"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
